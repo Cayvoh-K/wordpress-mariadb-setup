@@ -1,0 +1,14 @@
+# Ignore sensitive files
+wp-config.php
+*.pem
+*.key
+*.crt
+*.log
+
+# Ignore system and temporary files
+node_modules/
+vendor/
+.env
+*.zip
+.DS_Store
+
